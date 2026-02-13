@@ -1,0 +1,19 @@
+<div class="page">
+    <div class="card">
+        <h1>🔗 URL Shortener</h1>
+        <p class="subtitle">Turn long links into short, shareable URLs</p>
+
+        <input type="text" placeholder="Paste your long URL here..." [(ngModel)]="longUrl" />
+
+        <button (click)="shorten()" [disabled]="loading">
+            {{ loading ? 'Shortening...' : 'Shorten URL' }}
+        </button>
+
+        <p class="error" *ngIf="error">{{ error }}</p>
+
+        <div class="result" *ngIf="shortUrl.length > 0">
+            <span>{{ shortUrl }}</span>
+            <button class="copy" (click)="copy()">Copy</button>
+        </div>
+    </div>
+</div>
