@@ -5,13 +5,14 @@
 
         <input type="text" placeholder="Paste your long URL here..." [(ngModel)]="longUrl" />
 
-        <button (click)="shorten()" [disabled]="loading">
-            {{ loading ? 'Shortening...' : 'Shorten URL' }}
+        <button (click)="shorten()">
+            <!-- {{ loading ? 'Shortening...' : 'Shorten URL' }} -->
+            Shorten URL
         </button>
 
         <p class="error" *ngIf="error">{{ error }}</p>
 
-        <div class="result" *ngIf="shortUrl.length > 0">
+        <div class="result" *ngIf="shortUrl">
             <span>{{ shortUrl }}</span>
             <button class="copy" (click)="copy()">Copy</button>
         </div>
