@@ -3,8 +3,8 @@ import { Injectable } from '@angular/core';
 
 @Injectable({ providedIn: 'root' })
 export class UrlService {
-  // private apiUrl = 'https://url-shortener-wows.onrender.com/api/UrlShortener/';
-  private apiUrl = 'https://localhost:7029/api/UrlShortener/';
+  private apiUrl = 'https://url-shortener-wows.onrender.com/api/UrlShortener/';
+  // private apiUrl = 'https://localhost:7029/api/UrlShortener/';
 
   constructor(private http: HttpClient) {}
 

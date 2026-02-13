@@ -26,7 +26,7 @@ export class Home {
  shorten() {
   const url = this.longUrl.trim();
   this.error = '';
-  this.shortUrl = 'ss';
+  this.shortUrl = '';
 
   if (!url) {
     this.error = 'Please enter a valid URL';
